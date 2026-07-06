@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área do Protetor | Cadastro</title>
+    <link rel="stylesheet" href="../css/adotar.css">
+    <link rel="shortcut icon" href="../images/patinha.png" type="image/png">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="../images/patinha.png" alt="Logo Patinhas">
+            <h1>Patinhas</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="adotar.html">Adotar</a></li>
+                <li id="pc-li"><a href="login.html"  id="ativo">Área do Protetor</a></li>
+                <li id="mobile-li"><a href="login.html" id="ativo">Protetor</a></li>
+            </ul>
+        </nav>
+
+        <div class="btn">
+            <div class="btn-tema" id="tema">
+                <div class="btn-trocar-tema"></div>
+                <span>Trocar tema</span>
+            </div>
+
+            <div id="btn-sair">
+                <img src="../images/sair.png">
+                <span>Sair</span>
+            </div>
+        </div>
+
+    </header>
+    <main>
+        <article>
+            <header class="titulos griffin">
+                <h1 class="ocultar-titulo">Gerenciar pets para Adoção</h1>
+                <p class="ocultar-titulo">Cadastre e remova pets que estão para adoção</p>
+
+                <h1 class="ocultar">Entre pelo computador!</h1>
+                <p class="ocultar">Poupei minha sanidade e desisti de adaptar essa página para celular.</p>
+                <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3VteW5hN2M1NXVjZzRmcTkyYWJsYndwaGZncXYzZTA4NXl1ZTI1biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/yYSSBtDgbbRzq/giphy.gif" class="ocultar-img">
+            </header>
+
+            <div class="adotar-cards">
+                <button class="btn-excluir"></button>
+            </div>
+
+            <div id="cadastrar">+</div>
+
+        </article>
+    </main>
+    
+
+    <div id="fundo">
+        <form id="cadastro">
+            <h1>Cadastrar pet</h1>
+            <div class="cadastro-linha">
+                <div class="cadastro-conteudo">
+                    <label for="nome">Nome</label>
+                    <input type="text" placeholder="Ex: Rex" id="nome" required>
+                </div>  
+
+                <div class="cadastro-conteudo">
+                    <label for="especie">Espécie</label>
+                    <select name="especie" id="especie" required>
+                        <option value="Cachorro">Cachorro</option>
+                        <option value="Gato">Gato</option>
+                        <option value="Jacare">Jacaré</option>
+                        <option value="Roedor">Roedor</option>
+                        <option value="Dragao">Dragão</option>
+                    </select>
+                </div>     
+
+                <div class="cadastro-conteudo">
+                    <label for="sexo">Sexo</label>
+                    <select name="sexo" id="sexo" required>
+                        <option value="Macho">Macho</option>
+                        <option value="Fêmea">Fêmea</option>
+                    </select>
+                </div>     
+            </div>
+            
+            <div class="cadastro-linha">
+                <div class="cadastro-conteudo">
+                    <label for="raca">Raça</label>
+                    <input type="text" placeholder="Ex: Shiba, SDR" name="raca" id="raca" required>
+                </div> 
+
+                <div class="cadastro-conteudo">
+                    <label for="idade">Idade</label>
+                    <input type="text" placeholder="Ex: 2 Meses" name="idade" id="idade" required>
+                </div>
+            </div>
+
+            <div class="cadastro-conteudo">
+                <label for="contato">Contatos</label>
+                <input type="email" placeholder="E-mail para contato" name="contato" id="contato" required>
+            </div>
+
+            <div class="cadastro-conteudo">
+                <label for="url">URL da foto</label>
+                <input type="url" placeholder="https://exemplo.com/foto.jpg" name="url" id="url" required>
+            </div>
+
+            <div class="botoes">
+                <input type="submit" value="Cadastrar" id="btn-cadastro">
+                <button id="btn-cancelar">Cancelar</button>
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        <header>
+            <img src="../images/patinha.png" alt="Logo">
+            <h3>Patinhas</h3>
+        </header>
+        <p>Ao adotar, você não apenas ganha um companheiro<br>fiel, mas também transforma uma vida para sempre.</p>
+        <span>© 2026 Patinhas. Nenhum direito reservado, todas as informações desse site são fictícias.</span>
+    </footer>
+    <script src="../js/tema.js"></script>
+    <script src="../js/cadastro.js"></script>
+</body>
+</html>

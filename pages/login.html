@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área do Protetor | Login</title>
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="shortcut icon" href="../images/patinha.png" type="image/png">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="../images/patinha.png" alt="Logo Patinhas">
+            <h1>Patinhas</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="adotar.html">Adotar</a></li>
+                <li id="pc-li"><a href="login.html" id="ativo">Área do Protetor</a></li>
+                <li id="mobile-li"><a href="login.html" id="ativo">Protetor</a></li>
+            </ul>
+        </nav>
+
+        <div class="btn-tema" id="tema">
+            <div class="btn-trocar-tema"></div>
+            <span>Trocar tema</span>
+        </div>
+    </header>
+    <main>
+        <article>
+            <header class="protetor-info">
+                <div class="protetor-background">
+                    <img src="../images/suporte.png">
+                </div>
+                <h1>Área do Protetor</h1>
+                <p>Acesse sua área de adoção</p>
+            </header>
+
+            <form id="login">
+                <div class="login-conteudo">
+                    <label for="email">E-mail</label>
+                    <div class="login-input">
+                        <img src="../images/email.png">
+                        <input type="email" placeholder="seu@email.com" name="email" id="email" required>
+                    </div>
+                </div>
+
+                <div class="login-conteudo">
+                    <label for="senha">Senha</label>
+                    <div class="login-input">
+                        <img src="../images/senha.png">
+                        <input type="password" placeholder="sua senha" name="senha" id="senha" required>
+                    </div>
+                </div>
+
+                <input id="btn-login" type="submit" value="Entrar">
+
+                <div class="cadastro">
+                    <span>Ainda não tem cadastro?</span>
+                    <a href="registrar.html">Cadastre sua ONG ou perfil de protetor</a>
+                </div>
+            </form>
+        </article>
+    </main>
+
+    <footer>
+        <header>
+            <img src="../images/patinha.png" alt="Logo">
+            <h3>Patinhas</h3>
+        </header>
+        <p>Ao adotar, você não apenas ganha um companheiro<br>fiel, mas também transforma uma vida para sempre.</p>
+        <span>© 2026 Patinhas. Nenhum direito reservado, todas as informações desse site são fictícias.</span>
+    </footer>
+
+    <script src="../js/login.js"></script>
+    <script src="../js/tema.js"></script>
+</body>
+</html>
